@@ -1,0 +1,13 @@
+# Pliki tymczasowe Pythona
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Środowisko wirtualne (jeśli używasz)
+venv/
+.venv/
+
+# Pliki systemowe i IDE
+.vscode/
+.idea/
+.DS_Store
